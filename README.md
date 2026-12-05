@@ -1,14 +1,14 @@
-\# Storage Estimator
+# Storage Estimator
 
 
 
-\## Project Purpose
+## Project Purpose
 
 This Python program estimates storage requirements based on user-provided input.
 
 
 
-\## How to Run
+## How to Run
 
 Open the terminal in the project directory and execute:
 
@@ -18,13 +18,13 @@ Open the terminal in the project directory and execute:
 
 
 
-\## Example Input/Output
+## Example Input/Output
 
 The user enters the required storage parameters, and the program calculates and displays the estimated storage requirements.
 
 
 
-\## Author
+## Author
 
 Name: Rameen Arjmand
 
