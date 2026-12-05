@@ -11,16 +11,20 @@ total_gb = total_mb / 1024
 total_megabits = total_mb * 8
 transfer_seconds = total_megabits / upload_speed_mbps
 transfer_minutes = transfer_seconds / 60
+
 total_storage_with_backups_mb=total_mb*(number_of_backup_copies+1)
 total_storage_with_backups_gb=total_storage_with_backups_mb/1024
-
+transfer_hours = transfer_seconds / 3600
  #display calculated results
 print("Student:", student_name)
 print("Total storage (MB):", total_mb)
 print("Approx. total storage (GB):", total_gb)
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
+print("Ideal transfer time (hours):", transfer_hours)
 print("Total storage with backups (MB): ",total_storage_with_backups_mb)
 print("Total storage with backups (GB): ",total_storage_with_backups_gb)
+
+
 
 # this was made by Rameen Arjmand
