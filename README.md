@@ -1,5 +1,4 @@
-# Storage Estimator - Main Version
-
+# Storage Estimator - Main
 
 
 ## Project Purpose
