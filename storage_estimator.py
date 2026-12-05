@@ -22,3 +22,5 @@ print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
 print("Total storage with backups (MB): ",total_storage_with_backups_mb)
 print("Total storage with backups (GB): ",total_storage_with_backups_gb)
+
+# this was made by Rameen Arjmand
